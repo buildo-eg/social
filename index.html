@@ -1,10 +1,151 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta http-equiv="refresh" content="0; url=https://wa.me/201283945878?text=Hello%2C%20I%20need%20one%20Buildo%20kit">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buildo links</title>
+<meta name="claude:search" content="A link-in-bio page for Buildo with one large button each for the website, Facebook, TikTok, Instagram and WhatsApp. A centered column with the colorful Buildo logo and chunky toy-block style buttons in blue, orange, yellow and green on a studded baseplate background. Similar to a Linktree or social links landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+/*
+  VOICE: playful, friendly, made for curious kids and their parents.
+  IDEA: a toy building set: each link is a chunky glossy block.
+  PICTURE: the Buildo logo on a soft studded baseplate.
+  COLOUR and TYPE: the logo's blue, orange, yellow, green; Fredoka (rounded like the logo).
+  LAYOUT: one centered column, max 480px, works from 320px phones up.
+*/
+
+/* ============================================================
+   ✏️ EDIT YOUR COLORS HERE
+   Taken from the Buildo logo. Swap any of them if the website differs.
+   light-dark(LIGHT MODE COLOR, DARK MODE COLOR)
+   ============================================================ */
+:root{
+  --blue:    #0a5bb5;   /* logo "B" and "l" */
+  --orange:  #f26415;   /* logo "u" */
+  --yellow:  #fbbf0a;   /* logo "i" and wheel */
+  --green:   #22a03a;   /* logo "d" and robot */
+  --brand:   var(--blue);                      /* main button color */
+  --brand-ink: #ffffff;                        /* text on main button */
+  --bg:      light-dark(#f4f8ff, #0a1d3d);     /* page background */
+  --stud:    light-dark(#e1eafa, #12305e);     /* background dots */
+  --card:    light-dark(#ffffff, #10284f);     /* button background */
+  --ink:     light-dark(#10223f, #eef4ff);     /* main text */
+  --muted:   light-dark(#4f5f7a, #aebbd6);     /* secondary text */
+  --radius:  22px;                             /* button corner roundness */
+  --font: "Fredoka", "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+/* ============================================================ */
+
+:root{color-scheme:light dark}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{
+  margin:0;color:var(--ink);font:17px/1.5 var(--font);overflow-x:clip;
+  background:radial-gradient(circle,var(--stud) 7px,transparent 8px) 0 0/40px 40px,var(--bg);
+  display:flex;justify-content:center;
+}
+main{width:100%;max-width:480px;padding:40px 20px 28px;display:flex;flex-direction:column;align-items:center;min-height:100vh}
+
+.logo{width:min(100%,340px);margin:0 auto;font-size:0;filter:drop-shadow(0 10px 14px rgba(10,40,90,.18))}
+.logo img{display:block;width:100%;height:auto}
+.logo .txt{font-size:56px;font-weight:700;color:var(--blue);text-align:center}
+.tag{margin:18px 0 28px;color:var(--muted);text-align:center;max-width:32ch;font-weight:500;text-wrap:balance}
+
+.links{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:16px}
+.links li:nth-child(4n+1){--c2:var(--blue)}
+.links li:nth-child(4n+2){--c2:var(--orange)}
+.links li:nth-child(4n+3){--c2:var(--yellow)}
+.links li:nth-child(4n+4){--c2:var(--green)}
+.links a{
+  display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 18px 10px 10px;
+  background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;
+  border:2.5px solid var(--c2);border-radius:var(--radius);
+  box-shadow:0 6px 0 var(--c2);
+  transition:transform .15s ease,box-shadow .15s ease
+}
+.links a:hover{transform:translateY(-3px);box-shadow:0 9px 0 var(--c2)}
+.links a:active{transform:translateY(5px);box-shadow:0 1px 0 var(--c2)}
+.links a:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
+.links .ic{flex:none;width:46px;height:46px;border-radius:15px;display:grid;place-items:center;font-size:22px;color:#fff;background:var(--c,var(--brand));box-shadow:inset 0 -4px 0 rgba(0,0,0,.18),inset 0 3px 0 rgba(255,255,255,.3)}
+.links .lb{flex:1}
+.links .go{flex:none;color:var(--c2);font-size:16px}
+.links .primary a{background:var(--brand);color:var(--brand-ink);border-color:color-mix(in srgb,var(--brand) 70%,#000);box-shadow:0 6px 0 color-mix(in srgb,var(--brand) 60%,#000)}
+.links .primary a:hover{box-shadow:0 9px 0 color-mix(in srgb,var(--brand) 60%,#000)}
+.links .primary .ic{background:var(--yellow);color:var(--blue)}
+.links .primary .go{color:var(--brand-ink)}
+
+footer{margin-top:auto;padding-top:40px;color:var(--muted);font-size:14px;text-align:center}
+@media (prefers-reduced-motion:reduce){.links a{transition:none}.links a:hover,.links a:active{transform:none}}
+</style>
 </head>
 <body>
-  <a href="https://wa.me/201283945878?text=Hello%2C%20I%20need%20one%20Buildo%20kit">اضغط هنا</a>
+<main>
+  <h1 class="logo" id="logo"><img src="logo.png" alt="Buildo"></h1>
+  <p class="tag" id="tagline">Build, code and play. Follow us and say hi!</p>
+  <ul class="links" id="links"></ul>
+  <footer id="footer">© Buildo</footer>
+</main>
+
+<script>
+/* ============================================================
+   ✏️ EDIT YOUR LINKS HERE
+   Replace each "#" with the real link. Keep the quotes.
+   To hide a button, delete its whole line.
+   To reorder buttons, move the lines up or down.
+   ============================================================ */
+const PROFILE = {
+  name:    "Buildo",
+  tagline: "Build, code and play. Follow us and say hi!",
+  logo:    "logo.png"   // logo image file, kept next to index.html. Empty "" = show the name as text.
+};
+
+const LINKS = [
+  { label: "Visit our website", url: "#", icon: "fa-solid fa-globe",       color: "var(--brand)", primary: true },
+  { label: "Facebook",          url: "#", icon: "fa-brands fa-facebook-f", color: "#1877F2" },
+  { label: "Instagram",         url: "#", icon: "fa-brands fa-instagram",  color: "#E1306C" },
+  { label: "TikTok",            url: "#", icon: "fa-brands fa-tiktok",     color: "#111111" },
+  { label: "WhatsApp",          url: "#", icon: "fa-brands fa-whatsapp",   color: "#25D366" }
+  // WhatsApp link format: "https://wa.me/201234567890"  (country code + number, no + or spaces)
+];
+/* ============================================================ */
+
+{
+  document.getElementById("tagline").textContent = PROFILE.tagline;
+  document.getElementById("footer").textContent = "© " + new Date().getFullYear() + " " + PROFILE.name;
+  document.title = PROFILE.name + " links";
+
+  const logo = document.getElementById("logo");
+  if (PROFILE.logo) {
+    const img = document.createElement("img");
+    img.src = PROFILE.logo; img.alt = PROFILE.name;
+    logo.textContent = ""; logo.appendChild(img);
+  } else {
+    logo.innerHTML = ""; const t = document.createElement("span"); t.className = "txt"; t.textContent = PROFILE.name; logo.appendChild(t);
+  }
+
+  const list = document.getElementById("links");
+  for (const l of LINKS) {
+    const li = document.createElement("li");
+    if (l.primary) li.className = "primary";
+    const a = document.createElement("a");
+    a.href = l.url || "#";
+    if (a.getAttribute("href") !== "#") { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+    const ic = document.createElement("span");
+    ic.className = "ic"; ic.style.setProperty("--c", l.color || "var(--brand)");
+    const i = document.createElement("i"); i.className = l.icon; i.setAttribute("aria-hidden", "true");
+    ic.appendChild(i);
+    const lb = document.createElement("span"); lb.className = "lb"; lb.textContent = l.label;
+    const go = document.createElement("i"); go.className = "go fa-solid fa-arrow-right"; go.setAttribute("aria-hidden", "true");
+    a.append(ic, lb, go);
+    li.appendChild(a);
+    list.appendChild(li);
+  }
+}
+</script>
 </body>
 </html>
